@@ -17,3 +17,21 @@ From a educational perspective, some other aspects need to be adressed:
 
 we are looking for ways of working and best practices that makes these long term projects possible in an educational setting. Also we will address the challenges, explore the possibilities, and experiment with different solution directions.
 
+## Context Of our Organisation
+
+## Positive Effects of Long Running Educational Project
+
+## Envisioned Goals
+
+## Different Types of Long Running Educational Projects
+
+## Characteristics of Long Running Educational Projects
+
+## Guiding Long Running Educational Projects
+
+## Example project set-ups, that support  Long Running Educational Projects
+
+## Overview Semester Results
+
+## Examples of current Projects
+
