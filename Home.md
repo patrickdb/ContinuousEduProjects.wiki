@@ -19,21 +19,21 @@ we are looking for ways of working and best practices that makes these long term
 
 ## Context Of our Organisation
 
-## Positive Effects of Long Running Educational Project
+## Positive Effects of Continuous Educational Project
 
 ## Envisioned Goals
 
-## Different Types of Long Running Educational Projects
+## Different Types of Continuous Educational Projects
 
-## Characteristics of Long Running Educational Projects
+## Characteristics of Continuous Educational Projects
 
-## Guiding Long Running Educational Projects
+## Guiding Continuous Educational Projects
 
-## Example project set-ups, that support  Long Running Educational Projects
+## Example project set-ups, that support  Continuous Educational Projects
 
 ## Overview Semester Results
 
-## Examples of current Projects
+## Examples of current Continuous Educational Projects
 
 At this moment several projects run, that are continuously developped over multiple semesters and different student groups.
 Below is a list to their public archives:
