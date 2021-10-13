@@ -1,4 +1,4 @@
-Welcome to the TransferableEduProjects wiki!
+Welcome to the ContinuousEduProjects wiki!
 
 TransferableEduProjects are projects in an educational context, that are characterized by the fact that they are developped further by a new group of students in a new semester. These projects don't stop, but evolve over a longer period of time. These type of projects ask for a different guiding and end quality requirements to make them suitable for new groups of students.
 
