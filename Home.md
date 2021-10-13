@@ -44,5 +44,5 @@ _ One of the first projects on which is developped for a longer time, and is act
 * https://github.com/FIPost
 
 ## Self-Assessing projects
-_The below list gives the possibility to assess existing or new projects set-ups to determin how well they could be used as an continuous educational project_
+_ The below list gives the possibility to assess existing or new projects set-ups to determin how well they could be used as an continuous educational project _
 
