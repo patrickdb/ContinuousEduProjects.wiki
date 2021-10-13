@@ -35,3 +35,14 @@ we are looking for ways of working and best practices that makes these long term
 
 ## Examples of current Projects
 
+At this moment several projects run, that are continuously developped over multiple semesters and different student groups.
+Below is a list to their public archives:
+
+* https://github.com/DigitalExcellence
+_ One of the first projects on which is developped for a longer time, and is actively used. It served as a basis for many other projects _
+* https://github.com/ACI-Rental
+* https://github.com/FIPost
+
+## Self-Assessing projects
+_The below list gives the possibility to assess existing or new projects set-ups to determin how well they could be used as an continuous educational project_
+
