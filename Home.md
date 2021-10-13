@@ -39,7 +39,7 @@ At this moment several projects run, that are continuously developped over multi
 Below is a list to their public archives:
 
 * https://github.com/DigitalExcellence <br>
-_One of the first projects on which is developped for a longer time, and is actively used. It served as a basis for many other projects_
+_One of the first projects on which is developped for a longer time, and is actively used. It served as a basis for many other projects, like for example ACI-Rental and FIPost_
 * https://github.com/ACI-Rental
 * https://github.com/FIPost
 
