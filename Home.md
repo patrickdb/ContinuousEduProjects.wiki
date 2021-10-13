@@ -38,8 +38,8 @@ we are looking for ways of working and best practices that makes these long term
 At this moment several projects run, that are continuously developped over multiple semesters and different student groups.
 Below is a list to their public archives:
 
-* https://github.com/DigitalExcellence
-_ One of the first projects on which is developped for a longer time, and is actively used. It served as a basis for many other projects _
+* https://github.com/DigitalExcellence <br>
+_One of the first projects on which is developped for a longer time, and is actively used. It served as a basis for many other projects_
 * https://github.com/ACI-Rental
 * https://github.com/FIPost
 
