@@ -33,7 +33,7 @@ we are looking for ways of working and best practices that makes these long term
 
 ## Overview Semester Results
 
-## Examples of current Continuous Educational Projects
+## Examples of current Continuous Educational Projects (Open+)
 
 At this moment several projects run, that are continuously developped over multiple semesters and different student groups.
 Below is a list to their public archives:
