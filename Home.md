@@ -29,7 +29,19 @@ A term like _transferability_ might be considered as an acceptable alternative t
 
 ## Envisioned Goals
 
+## What is an Continuous Educational Project?
+
 ## Different Types of Continuous Educational Projects
+
+We can distinguish between different type of projects, that could all be considered 'continuous educational projects'
+
+* Pure educational, with the purpose to experience what it is like to work on an existing project.
+* Research projects
+* Explorative projects
+* Company contributions 
+
+TRL, technology readyness levels can help in determine in which phase a project is currently in.
+A higher TRL asks for other quality criteria of delivered products and availability of deployment environments.
 
 ## Characteristics of Continuous Educational Projects
 
