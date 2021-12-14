@@ -1,6 +1,6 @@
 Welcome to the ContinuousEduProjects wiki!
 
-TransferableEduProjects are projects in an educational context, that are characterized by the fact that they are developped further by a new group of students in a new semester. These projects don't stop, but evolve over a longer period of time. These type of projects ask for a different guiding and end quality requirements to make them suitable for new groups of students.
+ContinuousEduProjects are projects in an educational context, that are characterized by the fact that they are developped further by a new group of students in a new semester. These projects don't stop, but evolve over a longer period of time. These type of projects ask for a different guiding and end quality requirements to make them suitable for new groups of students.
 
 Experience shows some problems in these projects, that resemble real world projects like:
 > * Onboarding new teams, when those with knowledge are not there
@@ -16,6 +16,12 @@ From a educational perspective, some other aspects need to be adressed:
 
 
 we are looking for ways of working and best practices that makes these long term projects possible in an educational setting. Also we will address the challenges, explore the possibilities, and experiment with different solution directions.
+
+We call the transfer from work and knwoledge from one team to another the _handover_ of work. 
+Succes for handover is expressed in **system quality frameworks** like e.g. ISO9126 in terms of: maintainability, readibililty, portability.
+
+A term like _transferability_ might be considered as an acceptable alternative term. However this term is not mentioned in quality frameworks and might be confused with  _transferability_ in an academic or research context. In that context _transferability_ is seen as how a specific solution is generic enough, or can be generalized to be applied in another domain.
+
 
 ## Context Of our Organisation
 
