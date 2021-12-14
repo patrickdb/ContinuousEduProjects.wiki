@@ -49,7 +49,7 @@ _ The below list gives the possibility to assess existing or new projects set-up
 **Preparing for Transfer**
 Based on the research and best practices of student projects, a list is described below that can be used to determine if necessary activities are taken to increase the succes for transfer of a running project.
 
-This list is dynamic and open for change. Feel free to improve the list, by contributing your insights.
+This list is dynamic and open for change. Feel free to improve the list, by your insights.
 
 * [ ] Version management is present and can be taken over by a new team
 * [ ] Issue management is present and can be taken over by a new team
