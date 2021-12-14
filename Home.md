@@ -46,7 +46,7 @@ _One of the first projects on which is developped for a longer time, and is acti
 ## Self-Assessing projects
 _ The below list gives the possibility to assess existing or new projects set-ups to determin how well they could be used as an continuous educational project _
 
-**Preparing for Transfer**
+### Preparing for Transfer
 Based on the research and best practices of student projects, a list is described below that can be used to determine if necessary activities are taken to increase the succes for transfer of a running project.
 
 This list is dynamic and open for change. Feel free to improve the list, by [Contributing](https://github.com/patrickdb/ContinuousEduProjects/blob/master/CONTRIBUTING.MD)your insights.
