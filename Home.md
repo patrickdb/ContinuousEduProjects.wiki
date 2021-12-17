@@ -20,7 +20,7 @@ we are looking for ways of working and best practices that makes these long term
 We call the transfer from work and knwoledge from one team to another the _handover_ of work. 
 Succes for handover is expressed in **system quality frameworks** like e.g. ISO9126 in terms of: maintainability, readibililty, portability.
 
-A term like _transferability_ might be considered as an acceptable alternative term. However this term is not mentioned in quality frameworks and might be confused with  _transferability_ in an academic or research context. In that context _transferability_ is seen as how a specific solution is generic enough, or can be generalized to be applied in another domain.
+A term like _transferability_ might be considered as an acceptable alternative term. However this term is not mentioned in quality frameworks and might be confused with  _transferability_ in an academic or research context. In that context _transferability_ is seen as if solution is sufficiently generalized to be applied in another domain.
 
 
 ## Context Of our Organisation
