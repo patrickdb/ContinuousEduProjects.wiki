@@ -40,8 +40,32 @@ We can distinguish between different type of projects, that could all be conside
 * Explorative projects
 * Company contributions 
 
-TRL, technology readyness levels can help in determine in which phase a project is currently in.
+TRL, technology readiness levels can help to determine in which phase a project is currently in.
 A higher TRL asks for other quality criteria of delivered products and availability of deployment environments.
+
+## Phases of a Continuous Educational Project
+Students might work for a semester on a long-term continuous educational project. During this semester, three phases can be recognized
+
+During a semester, we can recognize three phases for a long-term project:
+* Explore
+* Add Value
+* Handover
+
+The diagram also shows how it can be mapped to the pattern of analyze, realize and validation.
+
+Each of these phases have some specific proceedings that can be recognized.
+
+### Explore
+When starting with a *brown field* project take your time to get familiar with what is already there. In practice, we have seen that it is quite common to stay upto two sprints in this phase. **A good start is half the work**. Discover the code. Look critical to what is received, where are possible improvements that are beneficial for future teams. But also, who has already knowledge, what is expected from your stakeholders? What are their major attention points?
+
+[Guidelines 'Exploration' Phase]()
+
+### Add Value
+
+[Guidelines 'Add Value' Phase]()
+
+### Handover
+[Guidelines 'Handover' Phase]()
 
 ## Characteristics of Continuous Educational Projects
 
