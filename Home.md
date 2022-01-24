@@ -46,6 +46,8 @@ A higher TRL asks for other quality criteria of delivered products and availabil
 ## Phases of a Continuous Educational Project
 Students might work for a semester on a long-term continuous educational project. During this semester, three phases can be recognized
 
+![](https://github.com/patrickdb/ContinuousEduProjects/blob/master/ContinuousProjectCycle.png)
+
 During a semester, we can recognize three phases for a long-term project:
 * Explore
 * Add Value
