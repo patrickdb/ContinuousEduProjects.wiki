@@ -69,6 +69,27 @@ When starting with a *brown field* project take your time to get familiar with w
 ### Handover
 [Guidelines 'Handover' Phase]()
 
+## What makes a project suitable for succesful handover?  
+*The following paragraph is describes the theory of how handover succes can be linked to quality attributes of your software system, as background information. You can directly go to the summary or guidelines without a problem.*
+
+It is not a one recipe for all, to answer this question. Many factors can be taken into account to create a project that is of sufficient *quality*, to make a handover a succes. 
+
+One thing is for sure: Making a project suitable for handover, cannot be done at the last moment! 
+
+It is just like with many other non-functionals like security, testability, performance, etcetera. These quality attributes have to be taken into account from the start of a project, and attention should be given to it during the whole development.
+
+The word *quality* has been mentioned a few times by now. This leads to the question: Which quality attributes can contribute to a succesful handover? Frameworks like [ISO25010](https://nl.wikipedia.org/wiki/ISO_25010) give us some suggestions: Maintainability and Portability seem to be good candidates, to start with. These categories have quality properties (specifically: Modularity, Analysability, Modifiability, Testability, Installability) that can be used to define activities which lay a foundation of software that has sufficient quality for handover. 
+
+Activities to assure a certain level of quality for handover, is not limited to only maintainability and portability. They lay a good foundation, but also look at the project context. For which environment (proto or production) are you building,  what is the maturity of the project? The *Technology Readyness Level (TRL)* of your project might help to determine if more quality attributes should be taken into account, for a succesful handover. Think for example of two projects. One TRL4 and the other on TRL6. Assuring high quality standards for maintainability and portability on TRL4 seems sufficient for a succesful handover. However on TRL6, quality attributes like security and performance might also be of major importance for a acceptable handover to the client.
+
+![](https://github.com/patrickdb/ContinuousEduProjects/blob/master/TRLs.png) 
+
+#### Summarizing:
+* Making a project suitable for handover, is not done at the end of a project
+* Succesful handovers can be linked to quality attributes like maintainability and portability. Properties of these attributes are: Modularity, Analysability, Modifiability and Testability
+* Based on the projects TRL, more quality properties might be on a satisfactory level. For example, TRL 6 project might need also more focus on security or performance
+
+
 ## Characteristics of Continuous Educational Projects
 
 ## Guiding Continuous Educational Projects
